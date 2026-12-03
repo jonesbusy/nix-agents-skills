@@ -115,6 +115,11 @@
         assert homeManagerConfig.config.programs.agent-skills.targets.agents.enable;
         assert homeManagerConfig.config.programs.agent-skills.targets.agents.dest == "$HOME/.agents/skills";
         assert homeManagerConfig.config.programs.agent-skills.targets.agents.structure == "symlink-tree";
+        assert homeManagerConfig.config.programs.agent-skills.targets.claude.enable;
+        assert
+          homeManagerConfig.config.programs.agent-skills.targets.claude.dest
+          == "\${CLAUDE_CONFIG_DIR:-$HOME/.claude}/skills";
+        assert homeManagerConfig.config.programs.agent-skills.targets.claude.structure == "symlink-tree";
         pkgs.runCommand "agent-skills-home-manager-module" { } "touch $out";
     };
 }

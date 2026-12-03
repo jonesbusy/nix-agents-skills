@@ -65,6 +65,8 @@ assert builtins.pathExists (
 );
 assert config.targets.agents.enable;
 assert config.targets.agents.structure == "symlink-tree";
+assert config.targets.claude.enable;
+assert config.targets.claude.structure == "symlink-tree";
 assert builtins.length module.imports == 1;
 assert homeManagerCheck.drvPath != "";
 true

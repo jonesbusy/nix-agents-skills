@@ -177,5 +177,10 @@ in
       enable = true;
       structure = "symlink-tree";
     };
+    # Claude Code only reads ${CLAUDE_CONFIG_DIR:-$HOME/.claude}/skills, not ~/.agents/skills.
+    targets.claude = {
+      enable = true;
+      structure = "symlink-tree";
+    };
   };
 }

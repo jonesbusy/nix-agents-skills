@@ -23,7 +23,7 @@ modules = [
 ];
 ```
 
-The module defines the skill sources and selection in one place. Home Manager links the selected skills into `~/.agents/skills`, independently of any agent application.
+The module defines the skill sources and selection in one place. Home Manager links the selected skills into both `~/.agents/skills` (for agents that read that path) and `${CLAUDE_CONFIG_DIR:-$HOME/.claude}/skills` (for Claude Code, which does not read `~/.agents/skills`), independently of any agent application.
 
 ## Validate
 
