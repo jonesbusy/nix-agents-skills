@@ -39,11 +39,11 @@
     "aws-agent-toolkit": {
       "flake": false,
       "locked": {
-        "lastModified": 1796456595,
-        "narHash": "sha256-sn8FgkT1vHYv4Omw6uNw7KdPIn5R82WmSwwHyYhnBTs=",
+        "lastModified": 1796505700,
+        "narHash": "sha256-V/nPpeUvAu4uhnKCji8sKBu2urVw73BqMKBdkp5cYUQ=",
         "owner": "aws",
         "repo": "agent-toolkit-for-aws",
-        "rev": "47fdb97647ceb24ee8fa4d98ad93f6fdd7e8b723",
+        "rev": "903433d67cc4eeab334355620373f33a0c162dd4",
         "type": "github"
       },
       "original": {
@@ -156,11 +156,11 @@
     "qmd": {
       "flake": false,
       "locked": {
-        "lastModified": 1795210444,
-        "narHash": "sha256-68Zh1jVBwnt1TlVMJ5CAq4ZtKZ7rXVKy0HKtDH858k8=",
+        "lastModified": 1796485031,
+        "narHash": "sha256-k+pSkowFLhy7UeBNXXcG6Z+xBUiFHRhftTE17lVRXEk=",
         "owner": "tobi",
         "repo": "qmd",
-        "rev": "8be0c42395c02ff73bce6d6c2e67d7905b0a771c",
+        "rev": "335195b753096a232a6a0171ec9c1e11f0d51719",
         "type": "github"
       },
       "original": {
