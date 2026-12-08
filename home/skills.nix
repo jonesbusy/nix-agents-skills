@@ -15,6 +15,8 @@
 let
   lib = nixpkgs.lib;
   # Flatten every skill directory; the assertion below rejects duplicate names.
+  # AWS skills not installed: some exceed pi's 1024-character description limit and are unused.
+  awsExcludedSkillNames = [ "aws-ai-ml" ];
   awsSkillsRoot = builtins.toPath "${aws-agent-toolkit}/skills";
   findSkillDirectories =
     root:
@@ -30,7 +32,9 @@ let
       };
     in
     current ++ descendants;
-  awsSkillDirectories = findSkillDirectories awsSkillsRoot;
+  awsSkillDirectories = lib.filter (skill: !(builtins.elem skill.name awsExcludedSkillNames)) (
+    findSkillDirectories awsSkillsRoot
+  );
   awsSkillNames = map (skill: skill.name) awsSkillDirectories;
   awesomeCopilotSkillNames = [
     "codeql"
