@@ -38,6 +38,9 @@ assert builtins.all (
 assert config.skills.enableAll == [ "jbang-agent-skills" ];
 assert builtins.pathExists (config.sources.jbang-agent-skills.path + "/jbang/SKILL.md");
 assert builtins.pathExists (config.sources.jbang-agent-skills.path + "/jbang-scripting/SKILL.md");
+assert skills."tui-design".from == "tui-design-skill";
+assert skills."tui-design".path == "tui-design";
+assert builtins.pathExists (config.sources.tui-design-skill.path + "/skills/tui-design/SKILL.md");
 assert skills.qmd.from == "qmd";
 assert skills.qmd.path == "qmd";
 assert builtins.pathExists (config.sources.qmd.path + "/skills/qmd/SKILL.md");

@@ -198,7 +198,8 @@
         "openai-skills": "openai-skills",
         "qmd": "qmd",
         "quarkus-skills": "quarkus-skills",
-        "softaworks-agent-toolkit": "softaworks-agent-toolkit"
+        "softaworks-agent-toolkit": "softaworks-agent-toolkit",
+        "tui-design-skill": "tui-design-skill"
       }
     },
     "softaworks-agent-toolkit": {
@@ -214,6 +215,22 @@
       "original": {
         "owner": "softaworks",
         "repo": "agent-toolkit",
+        "type": "github"
+      }
+    },
+    "tui-design-skill": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794737984,
+        "narHash": "sha256-d1L4XMUr1AMXYFXzNbID1dv3HMaUUs5blZ3W5KHz4rU=",
+        "owner": "pageton",
+        "repo": "tui-design-skill",
+        "rev": "03e76c06caa83f5c1c606cf28d46b92f6e129ef0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pageton",
+        "repo": "tui-design-skill",
         "type": "github"
       }
     }

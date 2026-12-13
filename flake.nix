@@ -58,6 +58,11 @@
       url = "github:tobi/qmd";
       flake = false;
     };
+
+    tui-design-skill = {
+      url = "github:pageton/tui-design-skill";
+      flake = false;
+    };
   };
 
   outputs =
@@ -74,6 +79,7 @@
       cloudflare-security-audit-skill,
       caveman,
       qmd,
+      tui-design-skill,
       ...
     }:
     let
@@ -92,6 +98,7 @@
           cloudflare-security-audit-skill
           caveman
           qmd
+          tui-design-skill
           ;
       };
       homeManagerConfig = home-manager.lib.homeManagerConfiguration {

@@ -10,6 +10,7 @@
   cloudflare-security-audit-skill,
   caveman,
   qmd,
+  tui-design-skill,
 }:
 { ... }:
 let
@@ -118,6 +119,10 @@ in
       path = builtins.toPath "${qmd}";
       subdir = "skills";
     };
+    sources.tui-design-skill = {
+      path = builtins.toPath "${tui-design-skill}";
+      subdir = "skills";
+    };
     skills.enableAll = [ "jbang-agent-skills" ];
     skills.explicit =
       awsExplicitSkills
@@ -171,6 +176,10 @@ in
         "verify-and-stop" = {
           from = "caveman";
           path = "verify-and-stop";
+        };
+        "tui-design" = {
+          from = "tui-design-skill";
+          path = "tui-design";
         };
         "qmd" = {
           from = "qmd";
