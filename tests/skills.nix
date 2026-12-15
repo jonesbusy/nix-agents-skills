@@ -43,6 +43,18 @@ assert skills."tui-design".path == "tui-design";
 assert builtins.pathExists (config.sources.tui-design-skill.path + "/skills/tui-design/SKILL.md");
 assert skills.qmd.from == "qmd";
 assert skills.qmd.path == "qmd";
+assert builtins.all
+  (
+    name:
+    skills.${name}.from == "chrome-devtools-mcp"
+    && skills.${name}.path == name
+    && builtins.pathExists (config.sources.chrome-devtools-mcp.path + "/skills/${name}/SKILL.md")
+  )
+  [
+    "chrome-devtools"
+    "chrome-devtools-cli"
+    "inspect-in-devtools"
+  ];
 assert builtins.pathExists (config.sources.qmd.path + "/skills/qmd/SKILL.md");
 assert skills."gh-fix-ci".from == "openai";
 assert skills."quarkus-update".from == "quarkus";

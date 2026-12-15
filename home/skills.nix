@@ -11,6 +11,7 @@
   caveman,
   qmd,
   tui-design-skill,
+  chrome-devtools-mcp,
 }:
 { ... }:
 let
@@ -123,6 +124,10 @@ in
       path = builtins.toPath "${tui-design-skill}";
       subdir = "skills";
     };
+    sources.chrome-devtools-mcp = {
+      path = builtins.toPath "${chrome-devtools-mcp}";
+      subdir = "skills";
+    };
     skills.enableAll = [ "jbang-agent-skills" ];
     skills.explicit =
       awsExplicitSkills
@@ -184,6 +189,18 @@ in
         "qmd" = {
           from = "qmd";
           path = "qmd";
+        };
+        "chrome-devtools" = {
+          from = "chrome-devtools-mcp";
+          path = "chrome-devtools";
+        };
+        "chrome-devtools-cli" = {
+          from = "chrome-devtools-mcp";
+          path = "chrome-devtools-cli";
+        };
+        "inspect-in-devtools" = {
+          from = "chrome-devtools-mcp";
+          path = "inspect-in-devtools";
         };
       };
     targets.agents = {

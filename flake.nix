@@ -63,6 +63,11 @@
       url = "github:pageton/tui-design-skill";
       flake = false;
     };
+
+    chrome-devtools-mcp = {
+      url = "github:ChromeDevTools/chrome-devtools-mcp";
+      flake = false;
+    };
   };
 
   outputs =
@@ -80,6 +85,7 @@
       caveman,
       qmd,
       tui-design-skill,
+      chrome-devtools-mcp,
       ...
     }:
     let
@@ -99,6 +105,7 @@
           caveman
           qmd
           tui-design-skill
+          chrome-devtools-mcp
           ;
       };
       homeManagerConfig = home-manager.lib.homeManagerConfiguration {

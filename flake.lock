@@ -68,6 +68,22 @@
         "type": "github"
       }
     },
+    "chrome-devtools-mcp": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797242416,
+        "narHash": "sha256-ANkF38pBH5nHF0DdUwe0mrQzDG8tWd2CqF8uoEgjMqg=",
+        "owner": "ChromeDevTools",
+        "repo": "chrome-devtools-mcp",
+        "rev": "111def7863257b7a41e67f84f6a59dbb005f639a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ChromeDevTools",
+        "repo": "chrome-devtools-mcp",
+        "type": "github"
+      }
+    },
     "cloudflare-security-audit-skill": {
       "flake": false,
       "locked": {
@@ -191,6 +207,7 @@
         "awesome-copilot": "awesome-copilot",
         "aws-agent-toolkit": "aws-agent-toolkit",
         "caveman": "caveman",
+        "chrome-devtools-mcp": "chrome-devtools-mcp",
         "cloudflare-security-audit-skill": "cloudflare-security-audit-skill",
         "home-manager": "home-manager",
         "jbang-agent-skills": "jbang-agent-skills",
