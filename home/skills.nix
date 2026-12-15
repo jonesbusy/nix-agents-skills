@@ -16,6 +16,13 @@
 { ... }:
 let
   lib = nixpkgs.lib;
+  pkgs = import nixpkgs { system = "x86_64-linux"; };
+  awesomeCopilotSource = pkgs.runCommandLocal "awesome-copilot-agent-skills" { } ''
+    mkdir -p "$out"
+    cp -a ${awesome-copilot}/skills "$out/skills"
+    chmod -R u+w "$out/skills"
+    rm -rf "$out/skills/chrome-devtools"
+  '';
   # Flatten every skill directory; the assertion below rejects duplicate names.
   # AWS skills not installed: some exceed pi's 1024-character description limit and are unused.
   awsExcludedSkillNames = [ "aws-ai-ml" ];
@@ -98,7 +105,7 @@ in
       subdir = "skills";
     };
     sources.awesome-copilot = {
-      path = builtins.toPath "${awesome-copilot}";
+      path = builtins.toPath "${awesomeCopilotSource}";
       subdir = "skills";
     };
     sources.jbang-agent-skills = {
