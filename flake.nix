@@ -68,6 +68,11 @@
       url = "github:ChromeDevTools/chrome-devtools-mcp";
       flake = false;
     };
+
+    gh-stack = {
+      url = "github:github/gh-stack";
+      flake = false;
+    };
   };
 
   outputs =
@@ -86,6 +91,7 @@
       qmd,
       tui-design-skill,
       chrome-devtools-mcp,
+      gh-stack,
       ...
     }:
     let
@@ -106,6 +112,7 @@
           qmd
           tui-design-skill
           chrome-devtools-mcp
+          gh-stack
           ;
       };
       homeManagerConfig = home-manager.lib.homeManagerConfiguration {

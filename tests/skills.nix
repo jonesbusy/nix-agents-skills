@@ -56,6 +56,9 @@ assert builtins.all
     "inspect-in-devtools"
   ];
 assert builtins.pathExists (config.sources.qmd.path + "/skills/qmd/SKILL.md");
+assert skills."gh-stack".from == "gh-stack";
+assert skills."gh-stack".path == "gh-stack";
+assert builtins.pathExists (config.sources.gh-stack.path + "/skills/gh-stack/SKILL.md");
 assert skills."gh-fix-ci".from == "openai";
 assert skills."quarkus-update".from == "quarkus";
 assert skills."security-audit".from == "cloudflare-security-audit-skill";

@@ -12,6 +12,7 @@
   qmd,
   tui-design-skill,
   chrome-devtools-mcp,
+  gh-stack,
 }:
 { ... }:
 let
@@ -135,6 +136,10 @@ in
       path = builtins.toPath "${chrome-devtools-mcp}";
       subdir = "skills";
     };
+    sources.gh-stack = {
+      path = builtins.toPath "${gh-stack}";
+      subdir = "skills";
+    };
     skills.enableAll = [ "jbang-agent-skills" ];
     skills.explicit =
       awsExplicitSkills
@@ -208,6 +213,10 @@ in
         "inspect-in-devtools" = {
           from = "chrome-devtools-mcp";
           path = "inspect-in-devtools";
+        };
+        "gh-stack" = {
+          from = "gh-stack";
+          path = "gh-stack";
         };
       };
     targets.agents = {
