@@ -73,6 +73,11 @@
       url = "github:github/gh-stack";
       flake = false;
     };
+
+    updatecli-skills = {
+      url = "github:updatecli/skills";
+      flake = false;
+    };
   };
 
   outputs =
@@ -92,6 +97,7 @@
       tui-design-skill,
       chrome-devtools-mcp,
       gh-stack,
+      updatecli-skills,
       ...
     }:
     let
@@ -113,6 +119,7 @@
           tui-design-skill
           chrome-devtools-mcp
           gh-stack
+          updatecli-skills
           ;
       };
       homeManagerConfig = home-manager.lib.homeManagerConfiguration {

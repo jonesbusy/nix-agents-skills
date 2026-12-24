@@ -13,6 +13,7 @@
   tui-design-skill,
   chrome-devtools-mcp,
   gh-stack,
+  updatecli-skills,
 }:
 { ... }:
 let
@@ -140,6 +141,10 @@ in
       path = builtins.toPath "${gh-stack}";
       subdir = "skills";
     };
+    sources.updatecli-skills = {
+      path = builtins.toPath "${updatecli-skills}";
+      subdir = "skills";
+    };
     skills.enableAll = [ "jbang-agent-skills" ];
     skills.explicit =
       awsExplicitSkills
@@ -217,6 +222,10 @@ in
         "gh-stack" = {
           from = "gh-stack";
           path = "gh-stack";
+        };
+        "updatecli" = {
+          from = "updatecli-skills";
+          path = "updatecli";
         };
       };
     targets.agents = {

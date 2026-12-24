@@ -233,7 +233,8 @@
         "qmd": "qmd",
         "quarkus-skills": "quarkus-skills",
         "softaworks-agent-toolkit": "softaworks-agent-toolkit",
-        "tui-design-skill": "tui-design-skill"
+        "tui-design-skill": "tui-design-skill",
+        "updatecli-skills": "updatecli-skills"
       }
     },
     "softaworks-agent-toolkit": {
@@ -265,6 +266,22 @@
       "original": {
         "owner": "pageton",
         "repo": "tui-design-skill",
+        "type": "github"
+      }
+    },
+    "updatecli-skills": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797514315,
+        "narHash": "sha256-KZCo1mgRt3LWjCKr8H5IhjbwhxO0Nru0tQJa1EyTVnU=",
+        "owner": "updatecli",
+        "repo": "skills",
+        "rev": "4a13cfa29649dfc3b35e8114921d4fe93363df60",
+        "type": "github"
+      },
+      "original": {
+        "owner": "updatecli",
+        "repo": "skills",
         "type": "github"
       }
     }
