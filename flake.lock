@@ -39,11 +39,11 @@
     "aws-agent-toolkit": {
       "flake": false,
       "locked": {
-        "lastModified": 1798033221,
-        "narHash": "sha256-Ia1w5mL5qsSWDkdmJLt6bpelJ8v8oMPNSIPZbSrOs6I=",
+        "lastModified": 1798116351,
+        "narHash": "sha256-gyz52qqTx2KVqSbj3ZLbafbWyHRFqKgweGJibZMYRtk=",
         "owner": "aws",
         "repo": "agent-toolkit-for-aws",
-        "rev": "854f7d923d2a5f61457c5df69d52f254afc3e476",
+        "rev": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
         "type": "github"
       },
       "original": {
@@ -71,11 +71,11 @@
     "chrome-devtools-mcp": {
       "flake": false,
       "locked": {
-        "lastModified": 1798042213,
-        "narHash": "sha256-akatdzFrY3YofRTZL5Mn3PL/fp2dgloEtVmVmUokb6c=",
+        "lastModified": 1798202598,
+        "narHash": "sha256-7UXvznqKfNrU55cr8iTQrNCCeRytbhB2pCRdtDW6Uck=",
         "owner": "ChromeDevTools",
         "repo": "chrome-devtools-mcp",
-        "rev": "84b2899cebf8799f2d267a56995d4b8c84f0d84f",
+        "rev": "2b6ac5072dec6da8b4812b135739c0e103f09f6f",
         "type": "github"
       },
       "original": {
@@ -155,11 +155,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
